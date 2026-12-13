@@ -1,0 +1,33 @@
+[package]
+name = "aniima-desktop"
+version = "0.1.0"
+description = "aniima desktop shell (docs/plan/10-desktop.md)"
+edition = "2021"
+publish = false
+
+[lib]
+name = "aniima_desktop_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7", features = [] }
+serde_json = "1"
+
+[dependencies]
+tauri = { version = "2.12", features = [] }
+tauri-plugin-single-instance = "2.5"
+tauri-plugin-window-state = "2.5"
+# Signed updates from latest.json on the Funnel origin (docs/plan/10 Packaging). Rust-side only: no updater permission is granted to the page.
+tauri-plugin-updater = "2"
+# Native "install and restart?" prompt for a downloaded update (Tauri 2 has no built-in message box). Rust-side only.
+tauri-plugin-dialog = "2"
+# Needed by tauri::generate_context! once tauri.conf.json carries plugin config.
+serde_json = "1"
+# Rust-side only (open external links); no opener permission is granted to the web page.
+tauri-plugin-opener = "2.7"
+
+# Windows-only: the server-loss hook listens to WebView2's NavigationCompleted (src/server_loss.rs).
+# Versions match what tauri-runtime-wry already resolves, so no second copy is compiled.
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows = "0.62"

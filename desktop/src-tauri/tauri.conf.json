@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "aniima",
+  "version": "0.1.0",
+  "identifier": "app.aniima.desktop",
+  "build": {
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "../bootstrap"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "aniima",
+        "url": "/",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 640,
+        "decorations": false,
+        "create": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://your-server.example.ts.net:8443 ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "displayLanguageSelector": false,
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "createUpdaterArtifacts": true,
+    "publisher": "aniima",
+    "copyright": "Copyright (c) 2026 aniima",
+    "category": "Entertainment",
+    "shortDescription": "aniima desktop",
+    "longDescription": "Desktop window for the aniima anime and manga tracker: loads the self-hosted web app."
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IENBN0RCNzQyMDc3QUUzQ0QKUldUTjQzb0hRcmQ5eXJhQUhzK0p0SHMrbUk3V2ErZkVvdnRDNHdQZFJLMGpLVzlLa1V1WHIzaGEK",
+      "endpoints": [
+        "https://your-server.example.ts.net:8443/desktop/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

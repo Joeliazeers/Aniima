@@ -1,0 +1,61 @@
+{
+  "data": {
+    "Page": {
+      "pageInfo": { "hasNextPage": false },
+      "media": [
+        {
+          "id": 81583,
+          "idMal": 51583,
+          "type": "MANGA",
+          "format": "MANGA",
+          "status": "FINISHED",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "34-sai Mushoku-san",
+            "english": null,
+            "native": "34\u6b73\u7121\u8077\u3055\u3093"
+          },
+          "synonyms": [
+            "Ms. Unemployed 34 Year Old",
+            "34 Sai Mushokusan",
+            "\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e40\u0e08\u0e4a\u0e17\u0e33\u0e2d\u0e30\u0e44\u0e23?"
+          ],
+          "description": "They say that the prime of one's career happens in their mid-thirties. During that time, women plan many things and tell themselves, &ldquo;I won't let this year go by without doing anything!&rdquo;<br><br>\nAnd then, a 34 year-old's life begins, hearing a new vacuum cleaner hum in the night shifts her moods as the Galactic Railroad runs in her mind...<br><br>\nShall we take a look at an unemployed's slow, laid-back daily life?\n",
+          "episodes": null,
+          "chapters": 100,
+          "volumes": 8,
+          "duration": null,
+          "season": null,
+          "seasonYear": null,
+          "startDate": { "year": 2011, "month": 5, "day": 2 },
+          "endDate": { "year": 2016, "month": 6, "day": 31 },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/cover\/medium\/51583.jpg",
+            "color": null
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/banner\/81583-Ayr8RmpL6TiL.jpg",
+          "genres": ["Comedy", "Drama", "Slice of Life"],
+          "averageScore": 60,
+          "popularity": 940,
+          "tags": [
+            { "name": "Seinen", "rank": 79 },
+            { "name": "Iyashikei", "rank": 79 },
+            { "name": "Female Protagonist", "rank": 66 },
+            { "name": "Primarily Adult Cast", "rank": 40 }
+          ],
+          "studios": { "edges": [] },
+          "staff": {
+            "edges": [
+              {
+                "role": "Story & Art",
+                "node": { "id": 99083, "name": { "full": "Takashi Ikeda" } }
+              }
+            ]
+          },
+          "relations": { "edges": [] }
+        }
+      ]
+    }
+  }
+}

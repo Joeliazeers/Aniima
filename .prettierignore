@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+drizzle/
+graphify-out/
+.claude/
+.agents/
+.playwright/
+# Markdown (plan docs, DESIGN.md) is hand-formatted; keep Prettier on code.
+*.md
+desktop/

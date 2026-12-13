@@ -1,0 +1,30 @@
+# Dev database only (docs/plan/08-deployment.md):
+#   docker compose -f compose.dev.yaml up -d --wait
+name: animangalist-dev
+
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      # Local-only credentials; the port is bound to 127.0.0.1.
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: C8SsrMU88M
+      POSTGRES_DB: animangalist
+    ports: ["127.0.0.1:5432:5432"]
+    # Top queries by time (docs/plan/07, Database); the extension itself: docker/dev-init.sql.
+    command: postgres -c shared_preload_libraries=pg_stat_statements
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./docker/dev-init.sql:/docker-entrypoint-initdb.d/10-test-db.sql:ro
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          'pg_isready -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"',
+        ]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  pgdata:

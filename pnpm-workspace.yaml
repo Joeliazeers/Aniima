@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
+
+overrides:
+  # GHSA-67mh-4wv8-2f99 (moderate): drizzle-kit's @esbuild-kit loader pins esbuild 0.18; it only transforms.
+  "@esbuild-kit/core-utils>esbuild": 0.25.12

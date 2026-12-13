@@ -1,0 +1,17 @@
+.git
+node_modules
+.next
+dist
+.env
+.env.*
+graphify-out
+.claude
+.agents
+.playwright
+.playwright-cli
+docs
+tests
+test-results
+playwright-report
+*.md
+desktop

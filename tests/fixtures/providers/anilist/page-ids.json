@@ -1,0 +1,1593 @@
+{
+  "data": {
+    "Page": {
+      "pageInfo": { "hasNextPage": false },
+      "media": [
+        {
+          "id": 154587,
+          "idMal": 52991,
+          "type": "ANIME",
+          "format": "TV",
+          "status": "FINISHED",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "Sousou no Frieren",
+            "english": "Frieren: Beyond Journey\u2019s End",
+            "native": "\u846c\u9001\u306e\u30d5\u30ea\u30fc\u30ec\u30f3"
+          },
+          "synonyms": [
+            "Frieren at the Funeral",
+            "\uc7a5\uc1a1\uc758 \ud504\ub9ac\ub80c",
+            "Frieren - Oltre la Fine del Viaggio",
+            "\u0e04\u0e33\u0e2d\u0e18\u0e34\u0e29\u0e10\u0e32\u0e19\u0e43\u0e19\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e08\u0e32\u0e01\u0e25\u0e32 Frieren",
+            "Frieren e a Jornada para o Al\u00e9m",
+            "Frieren \u2013 Nach dem Ende der Reise",
+            "\u846c\u9001\u7684\u8299\u8389\u84ee",
+            "Frieren: M\u00e1s all\u00e1 del final del viaje",
+            "Frieren en el funeral",
+            "S\u014ds\u014d no Fur\u012bren",
+            "Frieren. U kresu drogi",
+            "Frieren - Ph\u00e1p s\u01b0 ti\u1ec5n t\u00e1ng",
+            "\u0424\u0440\u0438\u0440\u0435\u043d, \u043f\u0440\u043e\u0432\u043e\u0436\u0430\u044e\u0449\u0430\u044f \u0432 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439 \u043f\u0443\u0442\u044c",
+            "\u0641\u0631\u064a\u0631\u0646: \u0645\u0627 \u0648\u0631\u0627\u0621 \u0646\u0647\u0627\u064a\u0629 \u0627\u0644\u0631\u062d\u0644\u0629",
+            "Frieren: Tras finalizar el viaje"
+          ],
+          "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure\u2026\n<br><br>\n(Source: Crunchyroll)",
+          "episodes": 28,
+          "chapters": null,
+          "volumes": null,
+          "duration": 24,
+          "season": "FALL",
+          "seasonYear": 2023,
+          "startDate": { "year": 2023, "month": 9, "day": 29 },
+          "endDate": { "year": 2024, "month": 3, "day": 22 },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/cover\/large\/bx154587-qQTzQnEJJ3oB.jpg",
+            "color": "#bbf1a1"
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/banner\/154587-ivXNJ23SM1xB.jpg",
+          "genres": ["Adventure", "Drama", "Fantasy"],
+          "averageScore": 91,
+          "popularity": 489088,
+          "tags": [
+            { "name": "Travel", "rank": 96 },
+            { "name": "Magic", "rank": 95 },
+            { "name": "Elf", "rank": 91 },
+            { "name": "Female Protagonist", "rank": 85 },
+            { "name": "Philosophy", "rank": 84 },
+            { "name": "Time Skip", "rank": 82 },
+            { "name": "Medieval", "rank": 82 },
+            { "name": "Found Family", "rank": 79 },
+            { "name": "Kuudere", "rank": 75 },
+            { "name": "Demons", "rank": 71 },
+            { "name": "Shounen", "rank": 71 },
+            { "name": "Foreign", "rank": 69 },
+            { "name": "Iyashikei", "rank": 63 },
+            { "name": "Adoption", "rank": 61 },
+            { "name": "Rural", "rank": 60 },
+            { "name": "Heterosexual", "rank": 58 },
+            { "name": "Aromantic", "rank": 58 },
+            { "name": "Dungeon", "rank": 56 },
+            { "name": "Asexual", "rank": 55 },
+            { "name": "Episodic", "rank": 54 },
+            { "name": "Religion", "rank": 47 },
+            { "name": "Rotoscoping", "rank": 47 },
+            { "name": "Snowscape", "rank": 43 },
+            { "name": "Spearplay", "rank": 42 },
+            { "name": "Dragons", "rank": 38 },
+            { "name": "CGI", "rank": 37 },
+            { "name": "Food", "rank": 36 },
+            { "name": "Horticulture", "rank": 30 }
+          ],
+          "studios": {
+            "edges": [
+              {
+                "isMain": false,
+                "node": {
+                  "id": 245,
+                  "name": "Toho",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": true,
+                "node": {
+                  "id": 11,
+                  "name": "MADHOUSE",
+                  "isAnimationStudio": true
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 6161,
+                  "name": "Shogakukan",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 6620,
+                  "name": "Nippon Television Network",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 62,
+                  "name": "Shogakukan-Shueisha Productions",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 17,
+                  "name": "Aniplex",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 53,
+                  "name": "Dentsu",
+                  "isAnimationStudio": false
+                }
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "ADR Producer (English)",
+                "node": {
+                  "id": 95472,
+                  "name": { "full": "Colleen Clinkenbeard" }
+                }
+              },
+              {
+                "role": "ADR Director (French)",
+                "node": {
+                  "id": 96613,
+                  "name": { "full": "Brigitte Lecordier" }
+                }
+              },
+              {
+                "role": "Storyboard (eps 4, 13, 17)",
+                "node": {
+                  "id": 100812,
+                  "name": { "full": "Yoshiaki Kawajiri" }
+                }
+              },
+              {
+                "role": "Episode Director (ep 15)",
+                "node": { "id": 100921, "name": { "full": "Morio Asaka" } }
+              },
+              {
+                "role": "Key Animation (ep 25)",
+                "node": {
+                  "id": 101187,
+                  "name": { "full": "Takahiro Yoshimatsu" }
+                }
+              },
+              {
+                "role": "Key Animation (eps 13, 18, 22)",
+                "node": { "id": 101548, "name": { "full": "Tetsuya Kumagai" } }
+              },
+              {
+                "role": "ADR Director (English)",
+                "node": { "id": 101729, "name": { "full": "Jad Saxton" } }
+              },
+              {
+                "role": "Key Animation (ep 6)",
+                "node": { "id": 101801, "name": { "full": "Yutaka Nakamura" } }
+              },
+              {
+                "role": "Key Animation (OP1, OP2, eps 1, 3)",
+                "node": { "id": 102136, "name": { "full": "Kou Yoshinari" } }
+              },
+              {
+                "role": "Animation (ED1)",
+                "node": { "id": 102136, "name": { "full": "Kou Yoshinari" } }
+              },
+              {
+                "role": "Production Committee",
+                "node": { "id": 102500, "name": { "full": "Toshio Nakatani" } }
+              },
+              {
+                "role": "Key Animation (ep 16)",
+                "node": { "id": 103251, "name": { "full": "Kyouko Yufu" } }
+              },
+              {
+                "role": "Key Animation (eps 4, 6)",
+                "node": { "id": 103979, "name": { "full": "Hironori Tanaka" } }
+              },
+              {
+                "role": "ADR Mixing (English)",
+                "node": { "id": 104093, "name": { "full": "Gino Palencia" } }
+              },
+              {
+                "role": "In-Between Animation (ep 7)",
+                "node": { "id": 104448, "name": { "full": "Takeshi Ookoshi" } }
+              },
+              {
+                "role": "Key Animation (ep 20)",
+                "node": { "id": 104500, "name": { "full": "Kenichi Umemoto" } }
+              },
+              {
+                "role": "Key Animation (OP1, OP2, eps 1, 2, 4-6, 9, 15, 21, 25, 27)",
+                "node": { "id": 107357, "name": { "full": "Toshiyuki Satou" } }
+              },
+              {
+                "role": "Key Animation (ep 19)",
+                "node": { "id": 107845, "name": { "full": "Kazuo Takigawa" } }
+              },
+              {
+                "role": "Key Animation (eps 6, 9)",
+                "node": {
+                  "id": 112047,
+                  "name": { "full": "Tatsuya Yoshihara" }
+                }
+              },
+              {
+                "role": "Art Director",
+                "node": { "id": 112991, "name": { "full": "Sawako Takagi" } }
+              },
+              {
+                "role": "Key Animation (OP1)",
+                "node": { "id": 112999, "name": { "full": "Yuu Yamashita" } }
+              },
+              {
+                "role": "Key Animation (eps 6, 9, 20, 27)",
+                "node": { "id": 114902, "name": { "full": "Tsutomu Miyazawa" } }
+              },
+              {
+                "role": "Key Animation (ep 6)",
+                "node": { "id": 114914, "name": { "full": "Shingo Yamashita" } }
+              },
+              {
+                "role": "Design Works",
+                "node": { "id": 118415, "name": { "full": "Mai Toda" } }
+              },
+              {
+                "role": "Key Animation (ep 3)",
+                "node": { "id": 118415, "name": { "full": "Mai Toda" } }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "SOURCE",
+                "node": { "id": 118586, "type": "MANGA" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 169811, "type": "ANIME" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 170068, "type": "ANIME" }
+              },
+              {
+                "relationType": "OTHER",
+                "node": { "id": 175691, "type": "ANIME" }
+              },
+              {
+                "relationType": "SEQUEL",
+                "node": { "id": 182255, "type": "ANIME" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 189513, "type": "ANIME" }
+              }
+            ]
+          }
+        },
+        {
+          "id": 1,
+          "idMal": 1,
+          "type": "ANIME",
+          "format": "TV",
+          "status": "FINISHED",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "Cowboy Bebop",
+            "english": "Cowboy Bebop",
+            "native": "\u30ab\u30a6\u30dc\u30fc\u30a4\u30d3\u30d0\u30c3\u30d7"
+          },
+          "synonyms": [
+            "\uce74\uc6b0\ubcf4\uc774 \ube44\ubc25",
+            "\u05e7\u05d0\u05d5\u05d1\u05d5\u05d9 \u05d1\u05d9\u05d1\u05d5\u05e4",
+            "\u0e04\u0e32\u0e27\u0e1a\u0e2d\u0e22 \u0e1a\u0e35\u0e1a\u0e4a\u0e2d\u0e1b",
+            "\u041a\u043e\u0432\u0431\u043e\u0439 \u0411\u0438\u0431\u043e\u043f",
+            "\u039a\u03b1\u03bf\u03c5\u03bc\u03c0\u03cc\u03b7\u03b4\u03b5\u03c2 \u03c4\u03bf\u03c5 \u0394\u03b9\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03bf\u03c2",
+            "Kowboj Bebop"
+          ],
+          "description": "Enter a world in the distant future, where Bounty Hunters roam the solar system. Spike and Jet, bounty hunting partners, set out on journeys in an ever struggling effort to win bounty rewards to survive.<br><br>\nWhile traveling, they meet up with other very interesting people. Could Faye, the beautiful and ridiculously poor gambler, Edward, the computer genius, and Ein, the engineered dog be a good addition to the group?",
+          "episodes": 26,
+          "chapters": null,
+          "volumes": null,
+          "duration": 24,
+          "season": "SPRING",
+          "seasonYear": 1998,
+          "startDate": { "year": 1998, "month": 4, "day": 3 },
+          "endDate": { "year": 1999, "month": 4, "day": 24 },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/cover\/large\/bx1-GCsPm7waJ4kS.png",
+            "color": "#f16b50"
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/banner\/1-OquNCNB6srGe.jpg",
+          "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+          "averageScore": 86,
+          "popularity": 471749,
+          "tags": [
+            { "name": "Space", "rank": 94 },
+            { "name": "Crime", "rank": 92 },
+            { "name": "Episodic", "rank": 89 },
+            { "name": "Ensemble Cast", "rank": 86 },
+            { "name": "Primarily Adult Cast", "rank": 85 },
+            { "name": "Philosophy", "rank": 84 },
+            { "name": "Tragedy", "rank": 83 },
+            { "name": "Travel", "rank": 82 },
+            { "name": "Found Family", "rank": 82 },
+            { "name": "Noir", "rank": 80 },
+            { "name": "Anti-Hero", "rank": 79 },
+            { "name": "Guns", "rank": 78 },
+            { "name": "Male Protagonist", "rank": 78 },
+            { "name": "Cyberpunk", "rank": 78 },
+            { "name": "Female Protagonist", "rank": 75 },
+            { "name": "Heterosexual", "rank": 72 },
+            { "name": "Terrorism", "rank": 69 },
+            { "name": "Martial Arts", "rank": 66 },
+            { "name": "Cyborg", "rank": 66 },
+            { "name": "Tomboy", "rank": 66 },
+            { "name": "Cowboys", "rank": 65 },
+            { "name": "Amnesia", "rank": 62 },
+            { "name": "Work", "rank": 60 },
+            { "name": "Gambling", "rank": 59 },
+            { "name": "Police", "rank": 52 },
+            { "name": "Yakuza", "rank": 51 },
+            { "name": "Drugs", "rank": 50 },
+            { "name": "Nudity", "rank": 49 },
+            { "name": "Cult", "rank": 47 },
+            { "name": "Tanned Skin", "rank": 42 },
+            { "name": "Circus", "rank": 36 },
+            { "name": "CGI", "rank": 20 },
+            { "name": "LGBTQ+ Themes", "rank": 20 }
+          ],
+          "studios": {
+            "edges": [
+              {
+                "isMain": true,
+                "node": {
+                  "id": 14,
+                  "name": "Sunrise",
+                  "isAnimationStudio": true
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 23,
+                  "name": "Bandai Visual",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 233,
+                  "name": "Bandai Entertainment",
+                  "isAnimationStudio": false
+                }
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "ADR Director (English)",
+                "node": {
+                  "id": 95269,
+                  "name": { "full": "Mary Elizabeth McGlynn" }
+                }
+              },
+              {
+                "role": "Theme Song Arrangement (OP, ED1-ED3)",
+                "node": { "id": 95508, "name": { "full": "Youko Kanno" } }
+              },
+              {
+                "role": "Music",
+                "node": { "id": 95508, "name": { "full": "Youko Kanno" } }
+              },
+              {
+                "role": "Theme Song Composition (OP, ED1-ED3)",
+                "node": { "id": 95508, "name": { "full": "Youko Kanno" } }
+              },
+              {
+                "role": "ADR Director (Brazilian Portuguese; Netflix)",
+                "node": {
+                  "id": 96108,
+                  "name": { "full": "F\u00e1bio Lucindo" }
+                }
+              },
+              {
+                "role": "ADR Director (Brazilian Portuguese; Funimation)",
+                "node": { "id": 96423, "name": { "full": "Marcelo Campos" } }
+              },
+              {
+                "role": "ADR Director (Brazilian Portuguese; Netflix)",
+                "node": { "id": 96445, "name": { "full": "Fernanda Bullara" } }
+              },
+              {
+                "role": "Script (German)",
+                "node": {
+                  "id": 96483,
+                  "name": { "full": "Bj\u00f6rn Schalla" }
+                }
+              },
+              {
+                "role": "ADR Director (German)",
+                "node": {
+                  "id": 96483,
+                  "name": { "full": "Bj\u00f6rn Schalla" }
+                }
+              },
+              {
+                "role": "ADR Director (Latin American Spanish; Funimation, Netflix)",
+                "node": {
+                  "id": 96846,
+                  "name": { "full": "Cristina Hern\u00e1ndez" }
+                }
+              },
+              {
+                "role": "Script (eps 17, 21)",
+                "node": {
+                  "id": 97009,
+                  "name": { "full": "Shinichirou Watanabe" }
+                }
+              },
+              {
+                "role": "Director",
+                "node": {
+                  "id": 97009,
+                  "name": { "full": "Shinichirou Watanabe" }
+                }
+              },
+              {
+                "role": "Storyboard (eps 1, 2, 5, 9, 17, 25, 26)",
+                "node": {
+                  "id": 97009,
+                  "name": { "full": "Shinichirou Watanabe" }
+                }
+              },
+              {
+                "role": "Episode Director (OP, ED)",
+                "node": {
+                  "id": 97009,
+                  "name": { "full": "Shinichirou Watanabe" }
+                }
+              },
+              {
+                "role": "Script (eps 2, 5, 7, 8, 11, 16, 17, 24)",
+                "node": { "id": 97096, "name": { "full": "Michiko Yokote" } }
+              },
+              {
+                "role": "Original Creator",
+                "node": { "id": 97197, "name": { "full": "Hajime Yatate" } }
+              },
+              {
+                "role": "Series Composition",
+                "node": { "id": 97334, "name": { "full": "Keiko Nobumoto" } }
+              },
+              {
+                "role": "Script (eps 1, 3, 6, 12, 13, 15, 22, 25, 26)",
+                "node": { "id": 97334, "name": { "full": "Keiko Nobumoto" } }
+              },
+              {
+                "role": "Script Assistance (ep 18)",
+                "node": { "id": 97501, "name": { "full": "Shouji Kawamori" } }
+              },
+              {
+                "role": "Setting Design Assistance",
+                "node": { "id": 97501, "name": { "full": "Shouji Kawamori" } }
+              },
+              {
+                "role": "Storyboard (eps 6, 7, 12, 13, 15, 22, 24)",
+                "node": { "id": 97762, "name": { "full": "Tensai Okamura" } }
+              },
+              {
+                "role": "Storyboard (ep 18)",
+                "node": { "id": 99002, "name": { "full": "Junichi Satou" } }
+              },
+              {
+                "role": "Script (ep 3)",
+                "node": { "id": 100165, "name": { "full": "Ryouta Yamaguchi" } }
+              },
+              {
+                "role": "Script (eps 9, 14, 23)",
+                "node": { "id": 100245, "name": { "full": "Dai Satou" } }
+              },
+              {
+                "role": "Setting Design Assistance",
+                "node": { "id": 100245, "name": { "full": "Dai Satou" } }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 5, "type": "ANIME" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 17205, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 30173, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 30174, "type": "MANGA" }
+              },
+              {
+                "relationType": "SUMMARY",
+                "node": { "id": 4037, "type": "ANIME" }
+              }
+            ]
+          }
+        },
+        {
+          "id": 105398,
+          "idMal": 121496,
+          "type": "MANGA",
+          "format": "MANGA",
+          "status": "FINISHED",
+          "countryOfOrigin": "KR",
+          "isAdult": false,
+          "title": {
+            "romaji": "Na Honjaman Level Up",
+            "english": "Solo Leveling",
+            "native": "\ub098 \ud63c\uc790\ub9cc \ub808\ubca8\uc5c5"
+          },
+          "synonyms": [
+            "I Level Up Alone",
+            "Only I Level Up",
+            "\u4ffa\u3060\u3051\u30ec\u30d9\u30eb\u30a2\u30c3\u30d7\u306a\u4ef6",
+            "\u6211\u7368\u81ea\u5347\u7d1a",
+            "Ore dake Level Up na Ken",
+            "\u041f\u043e\u0434\u043d\u044f\u0442\u0438\u0435 \u0443\u0440\u043e\u0432\u043d\u044f \u0432 \u043e\u0434\u0438\u043d\u043e\u0447\u043a\u0443",
+            "\u0422\u0456\u043b\u044c\u043a\u0438 \u044f \u0432\u0456\u0437\u044c\u043c\u0443 \u043d\u043e\u0432\u0438\u0439 \u0440\u0456\u0432\u0435\u043d\u044c",
+            "\u0412\u0435\u0431\u0442\u0443\u043d. \u041f\u043e\u0434\u043d\u044f\u0442\u0438\u0435 \u0443\u0440\u043e\u0432\u043d\u044f \u0432 \u043e\u0434\u0438\u043d\u043e\u0447\u043a\u0443. Solo Leveling"
+          ],
+          "description": "In a world where awakened beings called \u201cHunters\u201d must battle deadly monsters to protect humanity, Seong Jin-U, nicknamed \u201cthe weakest hunter of all mankind,\u201d finds himself in a constant struggle for survival. One day, after a brutal encounter in an overpowered dungeon wipes out his party and threatens to end his life, a mysterious System chooses him as its sole player: Jin-U has been granted the rare opportunity to level up his abilities, possibly beyond any known limits. Follow Jin-U\u2019s journey as he takes on ever-stronger enemies, both human and monster, to discover the secrets deep within the dungeons and the ultimate extent of his powers.\n<br><br>\n(Source: Tappytoon)\n<br><br>\n<i>Note: Includes 22 extra chapters.<\/i>",
+          "episodes": null,
+          "chapters": 201,
+          "volumes": 15,
+          "duration": null,
+          "season": null,
+          "seasonYear": null,
+          "startDate": { "year": 2018, "month": 3, "day": 4 },
+          "endDate": { "year": 2023, "month": 5, "day": 31 },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/cover\/large\/bx105398-b673Vt5ZSuz3.jpg",
+            "color": null
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/banner\/105398-4UrEhdqZukrg.jpg",
+          "genres": ["Action", "Adventure", "Fantasy"],
+          "averageScore": 84,
+          "popularity": 286930,
+          "tags": [
+            { "name": "Dungeon", "rank": 95 },
+            { "name": "Male Protagonist", "rank": 93 },
+            { "name": "Super Power", "rank": 92 },
+            { "name": "War", "rank": 90 },
+            { "name": "Full Color", "rank": 89 },
+            { "name": "Necromancy", "rank": 87 },
+            { "name": "Magic", "rank": 86 },
+            { "name": "Urban Fantasy", "rank": 84 },
+            { "name": "Gods", "rank": 79 },
+            { "name": "Creature Taming", "rank": 79 },
+            { "name": "Primarily Adult Cast", "rank": 68 },
+            { "name": "Long Strip", "rank": 66 },
+            { "name": "Politics", "rank": 65 },
+            { "name": "Demons", "rank": 64 },
+            { "name": "Post-Apocalyptic", "rank": 64 },
+            { "name": "Video Games", "rank": 62 },
+            { "name": "Tragedy", "rank": 60 },
+            { "name": "Foreign", "rank": 59 },
+            { "name": "Memory Manipulation", "rank": 59 },
+            { "name": "Anti-Hero", "rank": 57 },
+            { "name": "Time Manipulation", "rank": 57 },
+            { "name": "Age Regression", "rank": 56 },
+            { "name": "Heterosexual", "rank": 55 },
+            { "name": "Assassins", "rank": 54 },
+            { "name": "Chimera", "rank": 53 },
+            { "name": "Estranged Family", "rank": 53 },
+            { "name": "Language Barrier", "rank": 47 },
+            { "name": "Time Skip", "rank": 46 },
+            { "name": "Bullying", "rank": 40 },
+            { "name": "Snowscape", "rank": 20 },
+            { "name": "Marriage", "rank": 16 }
+          ],
+          "studios": { "edges": [] },
+          "staff": {
+            "edges": [
+              {
+                "role": "Art (chs 1-179)",
+                "node": { "id": 120178, "name": { "full": "Seong-Rak Jang" } }
+              },
+              {
+                "role": "Story (chs 1-92)",
+                "node": { "id": 129339, "name": { "full": "So-Ryeong Gi" } }
+              },
+              {
+                "role": "Original Story",
+                "node": { "id": 213723, "name": { "full": "Chu-Gong" } }
+              },
+              {
+                "role": "Story (chs 93-201)",
+                "node": { "id": 213724, "name": { "full": "Hyeon-Gun" } }
+              },
+              {
+                "role": "Lettering (English)",
+                "node": { "id": 225310, "name": { "full": "Abigail Blackman" } }
+              },
+              {
+                "role": "Translator (Polish)",
+                "node": {
+                  "id": 354458,
+                  "name": { "full": "Adrianna Jarz\u0119bowska" }
+                }
+              },
+              {
+                "role": "Art (chs 180-200)",
+                "node": { "id": 410229, "name": { "full": "DISCIPLES" } }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 151807, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 176496, "type": "ANIME" }
+              },
+              {
+                "relationType": "SEQUEL",
+                "node": { "id": 179445, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 184694, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 213846, "type": "ANIME" }
+              }
+            ]
+          }
+        },
+        {
+          "id": 30002,
+          "idMal": 2,
+          "type": "MANGA",
+          "format": "MANGA",
+          "status": "RELEASING",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "Berserk",
+            "english": "Berserk",
+            "native": "\u30d9\u30eb\u30bb\u30eb\u30af"
+          },
+          "synonyms": [
+            "\u0628\u064a\u0631\u0633\u064a\u0631\u0643",
+            "Beruseruku",
+            "\u0411\u0435\u0440\u0441\u0435\u0440\u043a",
+            "\u05d1\u05e8\u05d6\u05e8\u05e7",
+            "\u0628\u0631\u0632\u0631\u06a9",
+            "\u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e40\u0e0b\u0e34\u0e23\u0e4c\u0e01",
+            "\u70d9\u5370\u52c7\u58eb",
+            "\u70d9\u5370\u6218\u58eb",
+            "\ubca0\ub974\uc138\ub974\ud06c",
+            "Berserk Max",
+            "\u70d9\u5370\u6230\u58eb"
+          ],
+          "description": "His name is Guts, the Black Swordsman, a feared warrior spoken of only in whispers. Bearer of a gigantic sword, an iron hand, and the scars of countless battles and tortures, his flesh is also indelibly marked with The Brand, an unholy symbol that draws the forces of darkness to him and dooms him as their sacrifice. But Guts won't take his fate lying down; he'll cut a crimson swath of carnage through the ranks of the damned\u2014and anyone else foolish enough to oppose him! Accompanied by Puck the Elf, more an annoyance than a companion, Guts relentlessly follows a dark, bloodstained path that leads only to death...or vengeance.<br>\n<br>\n(Source: Dark Horse)<br>\n<br>\n<i>Notes:<br>\n- Volumes 1-5 contain the 16 prequel chapters 0A - 0P.<br>\n- <a href=\"https:\/\/anilist.co\/manga\/95821\/\">Chapter 83<\/a> was omitted from Volume 13 due to the author\u2019s request.<br>\n- Volume 14 includes \u201c<a href=\"https:\/\/anilist.co\/manga\/36408\/\">Berserk: The Prototype<\/a>\u201d.<br>\n- Due to the author's passing, starting from Chapter 365, the manga is illustrated by Studio Gaga (Miura's assistants) and supervised by Kouji Mori (a close friend of Miura's).<\/i>",
+          "episodes": null,
+          "chapters": null,
+          "volumes": null,
+          "duration": null,
+          "season": null,
+          "seasonYear": null,
+          "startDate": { "year": 1989, "month": 8, "day": 25 },
+          "endDate": { "year": null, "month": null, "day": null },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/cover\/large\/bx30002-Cul4OeN7bYtn.jpg",
+            "color": "#d6861a"
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/banner\/30002-3TuoSMl20fUX.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama",
+            "Fantasy",
+            "Horror",
+            "Psychological"
+          ],
+          "averageScore": 92,
+          "popularity": 246987,
+          "tags": [
+            { "name": "Tragedy", "rank": 97 },
+            { "name": "Seinen", "rank": 95 },
+            { "name": "Revenge", "rank": 94 },
+            { "name": "Male Protagonist", "rank": 94 },
+            { "name": "Demons", "rank": 92 },
+            { "name": "Cosmic Horror", "rank": 90 },
+            { "name": "Gore", "rank": 88 },
+            { "name": "Philosophy", "rank": 86 },
+            { "name": "Found Family", "rank": 85 },
+            { "name": "Anti-Hero", "rank": 83 },
+            { "name": "Travel", "rank": 83 },
+            { "name": "Rehabilitation", "rank": 83 },
+            { "name": "Mythology", "rank": 83 },
+            { "name": "Swordplay", "rank": 82 },
+            { "name": "Survival", "rank": 82 },
+            { "name": "Rape", "rank": 82 },
+            { "name": "Magic", "rank": 81 },
+            { "name": "War", "rank": 81 },
+            { "name": "Body Horror", "rank": 80 },
+            { "name": "Foreign", "rank": 78 },
+            { "name": "Gods", "rank": 77 },
+            { "name": "Religion", "rank": 77 },
+            { "name": "Primarily Adult Cast", "rank": 75 },
+            { "name": "Curses", "rank": 75 },
+            { "name": "Fairy", "rank": 74 },
+            { "name": "Nudity", "rank": 73 },
+            { "name": "Military", "rank": 72 },
+            { "name": "Politics", "rank": 72 },
+            { "name": "Disability", "rank": 72 },
+            { "name": "Time Skip", "rank": 71 },
+            { "name": "Amnesia", "rank": 70 },
+            { "name": "Elf", "rank": 69 },
+            { "name": "Torture", "rank": 69 },
+            { "name": "Witch", "rank": 68 },
+            { "name": "Coming of Age", "rank": 68 },
+            { "name": "Sadism", "rank": 68 },
+            { "name": "Dystopian", "rank": 68 },
+            { "name": "Heterosexual", "rank": 67 },
+            { "name": "Ensemble Cast", "rank": 66 },
+            { "name": "Kaiju", "rank": 66 },
+            { "name": "Skeleton", "rank": 64 },
+            { "name": "Achronological Order", "rank": 63 },
+            { "name": "Cult", "rank": 62 },
+            { "name": "Age Regression", "rank": 61 },
+            { "name": "Tomboy", "rank": 60 },
+            { "name": "Medieval", "rank": 60 },
+            { "name": "Adoption", "rank": 58 },
+            { "name": "Dungeon", "rank": 57 },
+            { "name": "Super Power", "rank": 56 },
+            { "name": "Kingdom Management", "rank": 56 },
+            { "name": "Slavery", "rank": 55 },
+            { "name": "Pregnancy", "rank": 55 },
+            { "name": "Prostitution", "rank": 55 },
+            { "name": "Cannibalism", "rank": 55 },
+            { "name": "Group Sex", "rank": 54 },
+            { "name": "Dragons", "rank": 53 },
+            { "name": "Monster Girl", "rank": 50 },
+            { "name": "Incest", "rank": 50 },
+            { "name": "LGBTQ+ Themes", "rank": 49 },
+            { "name": "Ships", "rank": 48 },
+            { "name": "Vore", "rank": 47 },
+            { "name": "Mermaid", "rank": 43 },
+            { "name": "Monster Boy", "rank": 43 },
+            { "name": "Masturbation", "rank": 38 },
+            { "name": "Fellatio", "rank": 35 },
+            { "name": "Meta", "rank": 10 }
+          ],
+          "studios": { "edges": [] },
+          "staff": {
+            "edges": [
+              {
+                "role": "Story & Art (vols 1-41)",
+                "node": { "id": 96868, "name": { "full": "Kentarou Miura" } }
+              },
+              {
+                "role": "Supervisor (vols 41- )",
+                "node": { "id": 101748, "name": { "full": "Kouji Mori" } }
+              },
+              {
+                "role": "Story & Art (vols 41- )",
+                "node": { "id": 143994, "name": { "full": "Studio Gaga" } }
+              },
+              {
+                "role": "Translator (Spanish)",
+                "node": {
+                  "id": 214718,
+                  "name": { "full": "Marc Bernab\u00e9" }
+                }
+              },
+              {
+                "role": "Translator (Polish)",
+                "node": {
+                  "id": 219478,
+                  "name": { "full": "Pawe\u0142 Dyba\u0142a" }
+                }
+              },
+              {
+                "role": "Translator (Portuguese)",
+                "node": { "id": 220675, "name": { "full": "Drik Sada" } }
+              },
+              {
+                "role": "Translator (English: vols 5-8, 10-)",
+                "node": { "id": 221089, "name": { "full": "Duane Johnson" } }
+              },
+              {
+                "role": "Translator (English: vols 1-4, 9)",
+                "node": { "id": 221979, "name": { "full": "Jason DeAngelis" } }
+              },
+              {
+                "role": "Translator (French)",
+                "node": { "id": 221980, "name": { "full": "David Deleule" } }
+              },
+              {
+                "role": "Translator (French)",
+                "node": {
+                  "id": 221981,
+                  "name": { "full": "Ren\u00e9-Gilles Deberdt" }
+                }
+              },
+              {
+                "role": "Touch-up Art & Lettering (English: vols 1-8)",
+                "node": { "id": 221984, "name": { "full": "Dan Nakrosis" } }
+              },
+              {
+                "role": "Translator (German: vols 4-)",
+                "node": {
+                  "id": 221986,
+                  "name": { "full": "John Schmitt-Weigand" }
+                }
+              },
+              {
+                "role": "Editing (Portuguese)",
+                "node": { "id": 233951, "name": { "full": "Diego Rodeguero" } }
+              },
+              {
+                "role": "Translator (Turkish: vols 3-4)",
+                "node": {
+                  "id": 275224,
+                  "name": { "full": "Alp \u0130lkkur\u015fun" }
+                }
+              },
+              {
+                "role": "Translator (Turkish: vols 1-2)",
+                "node": {
+                  "id": 275231,
+                  "name": { "full": "G\u00f6n\u00fcl \u00d6ztopuz" }
+                }
+              },
+              {
+                "role": "Lettering (Portuguese)",
+                "node": {
+                  "id": 331323,
+                  "name": { "full": "Di\u00f3genes Dih" }
+                }
+              },
+              {
+                "role": "Lettering (Portuguese)",
+                "node": { "id": 366958, "name": { "full": "Ricardo Santana" } }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 33, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 10218, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 12113, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 12115, "type": "ANIME" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 36408, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 21560, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 97643, "type": "ANIME" }
+              },
+              {
+                "relationType": "OTHER",
+                "node": { "id": 95821, "type": "MANGA" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 100299, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 155011, "type": "ANIME" }
+              }
+            ]
+          }
+        },
+        {
+          "id": 30013,
+          "idMal": 13,
+          "type": "MANGA",
+          "format": "MANGA",
+          "status": "RELEASING",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "ONE PIECE",
+            "english": "One Piece",
+            "native": "ONE PIECE"
+          },
+          "synonyms": [
+            "\uc6d0\ud53c\uc2a4",
+            "\u05d5\u05d5\u05d0\u05df \u05e4\u05d9\u05e1 ",
+            "One Piece - \u0411\u043e\u043b\u044c\u0448\u043e\u0439 \u043a\u0443\u0448",
+            "\u30ef\u30f3\u30d4\u30fc\u30b9",
+            "ONE PIECE\uff5e\u822a\u6d77\u738b\uff5e",
+            "\u0e27\u0e31\u0e19\u0e1e\u0e35\u0e0b"
+          ],
+          "description": "As a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of the buccaneer \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber...at the cost of never being able to swim again! Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure...one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world...\n<br><br>\n(Source: VIZ Media)",
+          "episodes": null,
+          "chapters": null,
+          "volumes": null,
+          "duration": null,
+          "season": null,
+          "seasonYear": null,
+          "startDate": { "year": 1997, "month": 7, "day": 22 },
+          "endDate": { "year": null, "month": null, "day": null },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/cover\/large\/bx30013-BeslEMqiPhlk.jpg",
+            "color": "#f1935d"
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/manga\/banner\/30013-hbbRZqC5MjYh.jpg",
+          "genres": ["Action", "Adventure", "Comedy", "Fantasy"],
+          "averageScore": 91,
+          "popularity": 234755,
+          "tags": [
+            { "name": "Pirates", "rank": 96 },
+            { "name": "Travel", "rank": 96 },
+            { "name": "Found Family", "rank": 95 },
+            { "name": "Shounen", "rank": 92 },
+            { "name": "Ensemble Cast", "rank": 91 },
+            { "name": "Prophecy", "rank": 90 },
+            { "name": "Super Power", "rank": 87 },
+            { "name": "Dystopian", "rank": 85 },
+            { "name": "Ships", "rank": 81 },
+            { "name": "Male Protagonist", "rank": 81 },
+            { "name": "Fugitive", "rank": 80 },
+            { "name": "Tragedy", "rank": 80 },
+            { "name": "Politics", "rank": 79 },
+            { "name": "Conspiracy", "rank": 79 },
+            { "name": "Crime", "rank": 79 },
+            { "name": "Military", "rank": 79 },
+            { "name": "Slapstick", "rank": 77 },
+            { "name": "Terrorism", "rank": 77 },
+            { "name": "War", "rank": 75 },
+            { "name": "Gods", "rank": 72 },
+            { "name": "Time Skip", "rank": 71 },
+            { "name": "Lost Civilization", "rank": 71 },
+            { "name": "Post-Apocalyptic", "rank": 70 },
+            { "name": "Slavery", "rank": 69 },
+            { "name": "Primarily Adult Cast", "rank": 69 },
+            { "name": "Anachronism", "rank": 68 },
+            { "name": "Mythology", "rank": 68 },
+            { "name": "Primarily Male Cast", "rank": 68 },
+            { "name": "Religion", "rank": 67 },
+            { "name": "Swordplay", "rank": 66 },
+            { "name": "Animals", "rank": 66 },
+            { "name": "Environmental", "rank": 65 },
+            { "name": "Gangs", "rank": 64 },
+            { "name": "Anti-Hero", "rank": 63 },
+            { "name": "Prison", "rank": 63 },
+            { "name": "Espionage", "rank": 62 },
+            { "name": "Anthropomorphism", "rank": 60 },
+            { "name": "Kaiju", "rank": 60 },
+            { "name": "Skeleton", "rank": 58 },
+            { "name": "Food", "rank": 58 },
+            { "name": "Samurai", "rank": 57 },
+            { "name": "Cyborg", "rank": 57 },
+            { "name": "Adoption", "rank": 56 },
+            { "name": "Henshin", "rank": 56 },
+            { "name": "Medicine", "rank": 55 },
+            { "name": "Assassins", "rank": 55 },
+            { "name": "Robots", "rank": 53 },
+            { "name": "Guns", "rank": 53 },
+            { "name": "Mermaid", "rank": 53 },
+            { "name": "Revenge", "rank": 53 },
+            { "name": "Surreal Comedy", "rank": 53 },
+            { "name": "Demons", "rank": 52 },
+            { "name": "Dragons", "rank": 51 },
+            { "name": "Drugs", "rank": 51 },
+            { "name": "Monster Girl", "rank": 50 },
+            { "name": "Meta", "rank": 50 },
+            { "name": "Amnesia", "rank": 49 },
+            { "name": "Battle Royale", "rank": 49 },
+            { "name": "Oiran", "rank": 48 },
+            { "name": "Desert", "rank": 48 },
+            { "name": "Time Manipulation", "rank": 47 },
+            { "name": "Transgender", "rank": 46 },
+            { "name": "Kemonomimi", "rank": 45 },
+            { "name": "Zombie", "rank": 44 },
+            { "name": "Memory Manipulation", "rank": 43 },
+            { "name": "Trains", "rank": 43 },
+            { "name": "Dinosaurs", "rank": 41 },
+            { "name": "Centaur", "rank": 41 },
+            { "name": "Ninja", "rank": 41 },
+            { "name": "Clone", "rank": 40 },
+            { "name": "Bar", "rank": 40 },
+            { "name": "Unrequited Love", "rank": 40 },
+            { "name": "Gender Bending", "rank": 39 },
+            { "name": "Aliens", "rank": 36 },
+            { "name": "Angels", "rank": 36 },
+            { "name": "Artificial Intelligence", "rank": 36 },
+            { "name": "Body Swapping", "rank": 35 },
+            { "name": "Arranged Marriage", "rank": 35 },
+            { "name": "Shapeshifting", "rank": 34 },
+            { "name": "Aromantic", "rank": 33 },
+            { "name": "Curses", "rank": 30 },
+            { "name": "Matriarchy", "rank": 30 }
+          ],
+          "studios": { "edges": [] },
+          "staff": {
+            "edges": [
+              {
+                "role": "Story & Art",
+                "node": { "id": 96881, "name": { "full": "Eiichirou Oda" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 97906, "name": { "full": "Tatsuma Eijiri" } }
+              },
+              {
+                "role": "Assistant (Former)",
+                "node": { "id": 98535, "name": { "full": "Shinya Suzuki" } }
+              },
+              {
+                "role": "Assistant",
+                "node": { "id": 98945, "name": { "full": "Mikio Itou" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 103532, "name": { "full": "Katsunori Matsui" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 107002, "name": { "full": "Yuusaku Shibata" } }
+              },
+              {
+                "role": "Assistant (Former)",
+                "node": { "id": 108255, "name": { "full": "Haruto Ikezawa" } }
+              },
+              {
+                "role": "Assistant (Former)",
+                "node": { "id": 120849, "name": { "full": "Ryou Ishiyama" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 121139, "name": { "full": "Tsunehiro Date" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 121264, "name": { "full": "Takamasa Moue" } }
+              },
+              {
+                "role": "Assistant (Former)",
+                "node": { "id": 124016, "name": { "full": "Masaoki Shindou" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 126173, "name": { "full": "Ei Andou" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 137228, "name": { "full": "Yoshikazu Amami" } }
+              },
+              {
+                "role": "Illustration (ch 1145)",
+                "node": { "id": 140342, "name": { "full": "Midori Matsuda" } }
+              },
+              {
+                "role": "Assistant (former)",
+                "node": { "id": 141200, "name": { "full": "Daiki Ihara" } }
+              },
+              {
+                "role": "Editing (2007-2008)",
+                "node": { "id": 168654, "name": { "full": "Kouhei Oonishi" } }
+              },
+              {
+                "role": "Editing (2006-2007)",
+                "node": { "id": 203388, "name": { "full": "Naoki Kawashima" } }
+              },
+              {
+                "role": "Editing (2014-2017)",
+                "node": { "id": 203390, "name": { "full": "Taku Sugita" } }
+              },
+              {
+                "role": "Touch-up Art & Lettering (English: vol 34)",
+                "node": {
+                  "id": 214069,
+                  "name": { "full": "Susan Daigle-Leach" }
+                }
+              },
+              {
+                "role": "Translator (Norwegian: vols 1-45)",
+                "node": { "id": 215014, "name": { "full": "Terje Nordberg" } }
+              },
+              {
+                "role": "Translator (English)",
+                "node": { "id": 218470, "name": { "full": "Stephen Paul" } }
+              },
+              {
+                "role": "Translator (Polish)",
+                "node": {
+                  "id": 219478,
+                  "name": { "full": "Pawe\u0142 Dyba\u0142a" }
+                }
+              },
+              {
+                "role": "Translator (Portuguese: vols 1-46)",
+                "node": { "id": 220675, "name": { "full": "Drik Sada" } }
+              },
+              {
+                "role": "Translator (Portuguese: vol 47-)",
+                "node": { "id": 220710, "name": { "full": "Felipe Monte" } }
+              },
+              {
+                "role": "Translator (German: vols 46-49)",
+                "node": { "id": 220987, "name": { "full": "Josef Shanel" } }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 15323, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 2107, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 19123, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 21, "type": "ANIME" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 35114, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 101918, "type": "ANIME" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 102533, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 103252, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 3848, "type": "ANIME" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 96427, "type": "MANGA" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 44414, "type": "MANGA" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 41926, "type": "MANGA" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 47152, "type": "MANGA" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 105234, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 82353, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 53251, "type": "MANGA" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 30881, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 99302, "type": "ANIME" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 30793, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 106572, "type": "ANIME" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 55146, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 110232, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 110233, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 110258, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 110259, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 104664, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 110409, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 110715, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 113686, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 117802, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 119425, "type": "MANGA" }
+              },
+              {
+                "relationType": "PREQUEL",
+                "node": { "id": 125826, "type": "MANGA" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 128291, "type": "MANGA" }
+              },
+              {
+                "relationType": "SIDE_STORY",
+                "node": { "id": 128292, "type": "MANGA" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 134184, "type": "MANGA" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 138283, "type": "MANGA" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 110450, "type": "MANGA" }
+              },
+              {
+                "relationType": "ALTERNATIVE",
+                "node": { "id": 146516, "type": "MANGA" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 154266, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 466, "type": "ANIME" }
+              },
+              {
+                "relationType": "CHARACTER",
+                "node": { "id": 75757, "type": "MANGA" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 171630, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 177475, "type": "ANIME" }
+              },
+              {
+                "relationType": "ADAPTATION",
+                "node": { "id": 183423, "type": "ANIME" }
+              },
+              {
+                "relationType": "PARENT",
+                "node": { "id": 183727, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 184804, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 188120, "type": "MANGA" }
+              },
+              {
+                "relationType": "SPIN_OFF",
+                "node": { "id": 216503, "type": "MANGA" }
+              }
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "idMal": 5,
+          "type": "ANIME",
+          "format": "MOVIE",
+          "status": "FINISHED",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "Cowboy Bebop: Tengoku no Tobira",
+            "english": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
+            "native": "\u30ab\u30a6\u30dc\u30fc\u30a4\u30d3\u30d0\u30c3\u30d7\u5929\u56fd\u306e\u6249"
+          },
+          "synonyms": [
+            "Cowboy Bebop Movie",
+            "Cowboy Bebop: The Movie",
+            "Cowboy Bebop: O Filme",
+            "Kowboj Bebop",
+            "Cowboy Bebop: Pukaj\u0105c do nieba bram"
+          ],
+          "description": "As the Cowboy Bebop crew travels the stars, they learn of the largest bounty yet, a huge 300 million Woolongs. Apparently, someone is wielding a hugely powerful chemical weapon, and of course the authorities are at a loss to stop it. The war to take down the most dangerous criminal yet forces the crew to face a true madman, with bare hope to succeed.\n<br><br>\n(Source: Anime News Network)",
+          "episodes": 1,
+          "chapters": null,
+          "volumes": null,
+          "duration": 115,
+          "season": "SUMMER",
+          "seasonYear": 2001,
+          "startDate": { "year": 2001, "month": 9, "day": 1 },
+          "endDate": { "year": 2001, "month": 9, "day": 1 },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/cover\/large\/bx5-NozHwXWdNLCz.jpg",
+            "color": "#f13500"
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/banner\/5-VOcSZFepDDhm.jpg",
+          "genres": ["Action", "Drama", "Mystery", "Sci-Fi"],
+          "averageScore": 82,
+          "popularity": 85107,
+          "tags": [
+            { "name": "Terrorism", "rank": 98 },
+            { "name": "Primarily Adult Cast", "rank": 86 },
+            { "name": "Philosophy", "rank": 81 },
+            { "name": "Crime", "rank": 80 },
+            { "name": "Martial Arts", "rank": 80 },
+            { "name": "Urban", "rank": 79 },
+            { "name": "Space", "rank": 76 },
+            { "name": "Noir", "rank": 76 },
+            { "name": "Amnesia", "rank": 75 },
+            { "name": "Cyberpunk", "rank": 73 },
+            { "name": "Anti-Hero", "rank": 73 },
+            { "name": "Ensemble Cast", "rank": 71 },
+            { "name": "Guns", "rank": 71 },
+            { "name": "Male Protagonist", "rank": 70 },
+            { "name": "Tomboy", "rank": 65 },
+            { "name": "Foreign", "rank": 64 },
+            { "name": "Work", "rank": 62 },
+            { "name": "Military", "rank": 62 },
+            { "name": "Cyborg", "rank": 54 },
+            { "name": "Female Protagonist", "rank": 53 }
+          ],
+          "studios": {
+            "edges": [
+              {
+                "isMain": true,
+                "node": { "id": 4, "name": "bones", "isAnimationStudio": true }
+              },
+              {
+                "isMain": true,
+                "node": {
+                  "id": 14,
+                  "name": "Sunrise",
+                  "isAnimationStudio": true
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 23,
+                  "name": "Bandai Visual",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 6444,
+                  "name": "Manga Entertainment",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 102,
+                  "name": "Funimation",
+                  "isAnimationStudio": false
+                }
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "ADR Director (English)",
+                "node": {
+                  "id": 95269,
+                  "name": { "full": "Mary Elizabeth McGlynn" }
+                }
+              },
+              {
+                "role": "Music",
+                "node": { "id": 95508, "name": { "full": "Youko Kanno" } }
+              },
+              {
+                "role": "Storyboard",
+                "node": {
+                  "id": 97009,
+                  "name": { "full": "Shinichirou Watanabe" }
+                }
+              },
+              {
+                "role": "Director",
+                "node": {
+                  "id": 97009,
+                  "name": { "full": "Shinichirou Watanabe" }
+                }
+              },
+              {
+                "role": "Original Creator",
+                "node": { "id": 97197, "name": { "full": "Hajime Yatate" } }
+              },
+              {
+                "role": "Script",
+                "node": { "id": 97334, "name": { "full": "Keiko Nobumoto" } }
+              },
+              {
+                "role": "Design Assistance",
+                "node": { "id": 97501, "name": { "full": "Shouji Kawamori" } }
+              },
+              {
+                "role": "Key Animation",
+                "node": { "id": 97762, "name": { "full": "Tensai Okamura" } }
+              },
+              {
+                "role": "Western Scene Storyboard",
+                "node": { "id": 97762, "name": { "full": "Tensai Okamura" } }
+              },
+              {
+                "role": "Assistant Animation Director",
+                "node": { "id": 97762, "name": { "full": "Tensai Okamura" } }
+              },
+              {
+                "role": "Key Animation",
+                "node": { "id": 98185, "name": { "full": "Mutsumi Sasaki" } }
+              },
+              {
+                "role": "In-Between Animation",
+                "node": { "id": 98185, "name": { "full": "Mutsumi Sasaki" } }
+              },
+              {
+                "role": "Key Animation",
+                "node": { "id": 99006, "name": { "full": "Haruo Sotozaki" } }
+              },
+              {
+                "role": "Action Storyboard",
+                "node": { "id": 99075, "name": { "full": "Yutaka Izubuchi" } }
+              },
+              {
+                "role": "Digital Works",
+                "node": { "id": 100151, "name": { "full": "Mitsuo Iso" } }
+              },
+              {
+                "role": "Key Animation",
+                "node": { "id": 100793, "name": { "full": "Shuukou Murase" } }
+              },
+              {
+                "role": "Key Animation",
+                "node": { "id": 100981, "name": { "full": "Hisashi Saitou" } }
+              },
+              {
+                "role": "Layout Assistance",
+                "node": { "id": 101188, "name": { "full": "Hirofumi Suzuki" } }
+              },
+              {
+                "role": "Storyboard Assistance",
+                "node": { "id": 101232, "name": { "full": "Yasuhiro Irie" } }
+              },
+              {
+                "role": "Key Animation",
+                "node": {
+                  "id": 101458,
+                  "name": { "full": "Yoshihiko Umakoshi" }
+                }
+              },
+              {
+                "role": "Key Animation",
+                "node": { "id": 101518, "name": { "full": "Masahiro Andou" } }
+              },
+              {
+                "role": "Animation Director",
+                "node": { "id": 101518, "name": { "full": "Masahiro Andou" } }
+              },
+              {
+                "role": "Assistant Animation Director",
+                "node": { "id": 101518, "name": { "full": "Masahiro Andou" } }
+              },
+              {
+                "role": "Producer",
+                "node": { "id": 101519, "name": { "full": "Masahiko Minami" } }
+              },
+              {
+                "role": "Action Storyboard",
+                "node": { "id": 101801, "name": { "full": "Yutaka Nakamura" } }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              { "relationType": "PARENT", "node": { "id": 1, "type": "ANIME" } }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

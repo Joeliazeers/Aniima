@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+/* Tokens come from DESIGN.md (Colors → Toggle-ready mapping). Edit them there. */
+@theme {
+  --color-primary: #7556ee;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #6a4be6;
+  --color-primary-pressed: #5d3fd8;
+  --color-link: #a08cff;
+  --color-focus-ring: #a08cff;
+  --color-border-control: #62666d;
+  --color-ink: #f7f8f8;
+  --color-ink-muted: #d0d6e0;
+  --color-ink-subtle: #8a8f98;
+  --color-ink-tertiary: #62666d;
+  --color-canvas: #010102;
+  --color-surface-1: #0f1011;
+  --color-surface-2: #141516;
+  --color-surface-3: #18191a;
+  --color-surface-4: #191a1b;
+  --color-hairline: #23252a;
+  --color-hairline-strong: #34343a;
+  --color-hairline-tertiary: #3e3e44;
+  --color-inverse-canvas: #ffffff;
+  --color-inverse-surface-1: #f5f6f6;
+  --color-inverse-surface-2: #f6f7f7;
+  --color-inverse-ink: #000000;
+  --color-semantic-success: #27a644;
+  --color-status-watching: #3fb950;
+  --color-status-completed: #58a6ff;
+  --color-status-plan: #9da3ad;
+  --color-status-paused: #d4a72c;
+  --color-status-dropped: #ec6a88;
+  --color-danger: #ff7b72;
+  --color-warning: #f0883e;
+  --color-info: #39c5cf;
+  --color-danger-fill: #b42318;
+  --color-semantic-overlay: #00000099;
+  --color-scrim: #010102b8;
+  --color-on-scrim: #f7f8f8;
+  /* Status stripe on a cover's scrim ribbon: the dark-theme hue in both themes (DESIGN.md media-card). */
+  --color-ribbon-current: #3fb950;
+  --color-ribbon-completed: #58a6ff;
+  --color-ribbon-planning: #9da3ad;
+  --color-ribbon-paused: #d4a72c;
+  --color-ribbon-dropped: #ec6a88;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --font-sans: var(--font-inter), "Noto Sans JP", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+/* The user's choice, set by next-themes. */
+[data-theme="light"] {
+  color-scheme: light;
+  --color-primary: #6140dc;
+  --color-primary-hover: #5836d0;
+  --color-primary-pressed: #4d2ec0;
+  --color-link: #6140dc;
+  --color-focus-ring: #6140dc;
+  --color-border-control: #7a7f87;
+  --color-ink: #0f1011;
+  --color-ink-muted: #3c4149;
+  --color-ink-subtle: #5f646c;
+  --color-ink-tertiary: #7a7f87;
+  --color-canvas: #fcfcfd;
+  --color-surface-1: #f5f6f7;
+  --color-surface-2: #eff0f2;
+  --color-surface-3: #e8e9ec;
+  --color-surface-4: #e2e3e7;
+  --color-hairline: #cfd1d7;
+  --color-hairline-strong: #b4b7bf;
+  --color-hairline-tertiary: #a9adb5;
+  --color-inverse-canvas: #0f1011;
+  --color-inverse-surface-1: #18191a;
+  --color-inverse-surface-2: #1e1f21;
+  --color-inverse-ink: #ffffff;
+  --color-semantic-success: #13702c;
+  --color-status-watching: #116329;
+  --color-status-completed: #0550ae;
+  --color-status-plan: #57606a;
+  --color-status-paused: #7d4e00;
+  --color-status-dropped: #a8325e;
+  --color-danger: #b42318;
+  --color-warning: #9a3412;
+  --color-info: #0b6b75;
+}
+
+/* First paint and no-JS: follow the OS until next-themes sets data-theme. */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --color-primary: #6140dc;
+    --color-primary-hover: #5836d0;
+    --color-primary-pressed: #4d2ec0;
+    --color-link: #6140dc;
+    --color-focus-ring: #6140dc;
+    --color-border-control: #7a7f87;
+    --color-ink: #0f1011;
+    --color-ink-muted: #3c4149;
+    --color-ink-subtle: #5f646c;
+    --color-ink-tertiary: #7a7f87;
+    --color-canvas: #fcfcfd;
+    --color-surface-1: #f5f6f7;
+    --color-surface-2: #eff0f2;
+    --color-surface-3: #e8e9ec;
+    --color-surface-4: #e2e3e7;
+    --color-hairline: #cfd1d7;
+    --color-hairline-strong: #b4b7bf;
+    --color-hairline-tertiary: #a9adb5;
+    --color-inverse-canvas: #0f1011;
+    --color-inverse-surface-1: #18191a;
+    --color-inverse-surface-2: #1e1f21;
+    --color-inverse-ink: #ffffff;
+    --color-semantic-success: #13702c;
+    --color-status-watching: #116329;
+    --color-status-completed: #0550ae;
+    --color-status-plan: #57606a;
+    --color-status-paused: #7d4e00;
+    --color-status-dropped: #a8325e;
+    --color-danger: #b42318;
+    --color-warning: #9a3412;
+    --color-info: #0b6b75;
+  }
+}
+
+/* Sticky bars never hide focus (DESIGN.md, Navigation): the top bar is 56px; on phones the tab bar, while it
+   shows (signed in), takes 64px plus the safe-area inset and replaces the top bar's links. */
+html {
+  --tab-bar-h: 0px;
+  scroll-padding-top: 3.5rem;
+  scroll-padding-bottom: var(--tab-bar-h);
+}
+@media (width < 48rem) {
+  html:has([data-tab-bar]) {
+    --tab-bar-h: calc(4rem + env(safe-area-inset-bottom));
+  }
+  html:has([data-tab-bar]) [data-top-nav] {
+    display: none;
+  }
+}
+
+/* Desktop shell (docs/plan/10): layout.tsx's inline script sets data-shell before first paint, so the web
+   chrome hides and the title bar's and sidebar's space is kept before their client components hydrate.
+   The sidebar is signed in only; the tab bar's presence is that signal on the server-rendered page. */
+html {
+  --sticky-top: 3.5rem;
+}
+html[data-shell] {
+  --shell-bar-h: 2.5rem;
+  --shell-side-w: 0px;
+  --sticky-top: var(--shell-bar-h);
+  scroll-padding-top: var(--shell-bar-h);
+}
+html[data-shell]:has([data-tab-bar]) {
+  --shell-side-w: 15rem;
+}
+html[data-shell][data-sidebar="collapsed"]:has([data-tab-bar]) {
+  --shell-side-w: 3.5rem;
+}
+html[data-shell] :is([data-site-header], [data-tab-bar]) {
+  display: none;
+}
+html[data-shell] body {
+  padding: var(--shell-bar-h) 0 0 var(--shell-side-w);
+}
+
+body {
+  padding-bottom: var(--tab-bar-h);
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Shared focus ring (DESIGN.md, Elevation & Depth level 4). */
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Slider: 4px track filled to --fill, 24px ink thumb inside the 44px input. */
+.slider {
+  appearance: none;
+  background: transparent;
+}
+.slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--color-ink-muted) var(--fill),
+    var(--color-border-control) var(--fill)
+  );
+}
+.slider::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--color-ink-muted) var(--fill),
+    var(--color-border-control) var(--fill)
+  );
+}
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  margin-top: -10px;
+  border-radius: 9999px;
+  border: 0;
+  background: var(--color-ink);
+}
+.slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  border: 0;
+  background: var(--color-ink);
+}
+
+/* The wordmark ships in two inks (navy for light, white for dark); the theme picks one with no JS. */
+.wordmark-on-light {
+  display: none;
+}
+[data-theme="light"] .wordmark-on-light {
+  display: block;
+}
+[data-theme="light"] .wordmark-on-dark {
+  display: none;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .wordmark-on-light {
+    display: block;
+  }
+  :root:not([data-theme]) .wordmark-on-dark {
+    display: none;
+  }
+}

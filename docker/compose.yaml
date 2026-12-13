@@ -1,0 +1,123 @@
+# Production stack (docs/plan/08-deployment.md). Use scripts/deploy.sh; for manual commands:
+#   docker compose -f docker/compose.yaml --env-file .env <cmd>        (from the repo root)
+# --env-file feeds the ${...} below; without it Compose looks for docker/.env and finds nothing.
+name: animangalist
+
+x-app: &app
+  env_file: ../.env
+  environment:
+    # Built here so the password lives only in POSTGRES_PASSWORD (hex, so URL-safe).
+    DATABASE_URL: postgres://${POSTGRES_USER:?set in .env}:${POSTGRES_PASSWORD:?set in .env}@db:5432/${POSTGRES_DB:?set in .env}
+
+# pg_dump clients: run as the owner of BACKUP_DIR, so dumps stay private (0600) yet rsync-able by that user.
+x-pg-client: &pg-client
+  image: postgres:18-alpine
+  user: "${BACKUP_UID:?set in .env}:${BACKUP_GID:?set in .env}"
+  environment:
+    PGHOST: db
+    PGUSER: ${POSTGRES_USER:?set in .env}
+    PGPASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+    PGDATABASE: ${POSTGRES_DB:?set in .env}
+  depends_on:
+    db: { condition: service_healthy }
+  restart: unless-stopped
+
+services:
+  db:
+    image: postgres:18-alpine
+    env_file: ../.env
+    volumes:
+      # Postgres 18 images keep data in /var/lib/postgresql/18/docker; mount the parent.
+      # create_host_path: false → a missing SSD mount (e.g. after a reboot) fails the start
+      # instead of Docker creating an empty dir on the system disk.
+      - type: bind
+        source: ${PG_DATA_DIR:?set in .env}
+        target: /var/lib/postgresql
+        bind: { create_host_path: false }
+    # Docker's default 64 MB /dev/shm is too small for parallel query workers.
+    shm_size: 256mb
+    # Tuned for the G15; adjust to its RAM (shared_buffers 25%, effective_cache_size ~60%).
+    command: >
+      postgres -c shared_buffers=2GB -c effective_cache_size=6GB
+               -c work_mem=16MB -c random_page_cost=1.1
+               -c shared_preload_libraries=pg_stat_statements
+    healthcheck:
+      # Over TCP: on first boot the init-time server answers on the socket before it accepts TCP.
+      test:
+        [
+          "CMD-SHELL",
+          'pg_isready -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"',
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 60s
+    restart: unless-stopped
+
+  migrate:
+    <<: *app
+    image: animangalist-worker:${TAG:-latest}
+    # Migrations, then the idempotent admin seed (docs/plan/04 §4.2): a missing ADMIN_* fails the deploy.
+    command:
+      [
+        "sh",
+        "-c",
+        "node dist/scripts/migrate.js && node dist/scripts/seed-admin.js",
+      ]
+    depends_on:
+      db: { condition: service_healthy }
+    restart: "no"
+
+  web:
+    <<: *app
+    image: animangalist-web:${TAG:-latest}
+    # Host :3000 is taken (Anime Breaker, Forgejo). Only Tailscale Funnel reaches this (127.0.0.1:3100).
+    ports: ["127.0.0.1:3100:3000"]
+    # Desktop installer + latest.json, served at /desktop/<file> (docs/plan/10). Created empty on first
+    # deploy; the runbook "Rilis desktop" copies a release in, no image rebuild needed.
+    environment:
+      DESKTOP_RELEASE_DIR: /desktop-releases
+      DATABASE_URL: postgres://${POSTGRES_USER:?set in .env}:${POSTGRES_PASSWORD:?set in .env}@db:5432/${POSTGRES_DB:?set in .env}
+    volumes:
+      - type: bind
+        source: ${DESKTOP_RELEASE_HOST_DIR:-/srv/animangalist/desktop}
+        target: /desktop-releases
+        read_only: true
+        bind: { create_host_path: true }
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+
+  worker:
+    <<: *app
+    image: animangalist-worker:${TAG:-latest}
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    # Longer than config.worker.stopTimeoutMs: running jobs stop at a page boundary and resume later.
+    stop_grace_period: 45s
+    restart: unless-stopped
+
+  backup:
+    <<: *pg-client
+    volumes:
+      - &backup-dir
+        type: bind
+        source: ${BACKUP_DIR:?set in .env}
+        target: /backups
+        bind: { create_host_path: false }
+      - ./backup.sh:/backup.sh:ro
+    entrypoint: ["/bin/sh", "/backup.sh"]
+
+  # Catalog tables only, for the dev PC (docs/plan/03, "Dev data"): $BACKUP_DIR/catalog/catalog.dump.
+  catalog-snapshot:
+    <<: *pg-client
+    volumes:
+      - *backup-dir
+      - ../scripts/catalog-snapshot.sh:/catalog-snapshot.sh:ro
+    entrypoint: ["/bin/sh", "/catalog-snapshot.sh"]

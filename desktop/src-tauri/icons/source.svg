@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- aniima app icon (docs/plan/10 Packaging): redrawn from APP_ICON_DRAFT.png, the purple tile.
+       Render to app-icon.png (1024x1024 RGBA, transparent corners), then `cargo tauri icon icons/app-icon.png`. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a6bf5"/>
+      <stop offset="1" stop-color="#6a4be6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#tile)"/>
+  <g transform="translate(0 27)">
+    <g fill="#fff">
+      <rect x="326" y="470" width="140" height="330" rx="70"/>
+      <rect x="558" y="470" width="140" height="330" rx="70"/>
+      <circle cx="396" cy="410" r="86"/>
+      <circle cx="628" cy="410" r="86"/>
+      <path d="M512 160 C522 225 540 243 604 253 C540 263 522 281 512 346 C502 281 484 263 420 253 C484 243 502 225 512 160 Z" transform="translate(0 -18) scale(1)"/>
+    </g>
+    <g fill="#6a4be6">
+      <ellipse cx="372" cy="408" rx="11" ry="17"/>
+      <ellipse cx="420" cy="408" rx="11" ry="17"/>
+      <ellipse cx="604" cy="408" rx="11" ry="17"/>
+      <ellipse cx="652" cy="408" rx="11" ry="17"/>
+    </g>
+  </g>
+</svg>

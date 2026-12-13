@@ -1,0 +1,73 @@
+{
+  "id": 2,
+  "title": "Berserk",
+  "main_picture": {
+    "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/157897.jpg",
+    "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/157897l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": ["Berserk: The Prototype"],
+    "en": "Berserk",
+    "ja": "\u30d9\u30eb\u30bb\u30eb\u30af"
+  },
+  "start_date": "1989-08-25",
+  "synopsis": "Guts, a former mercenary now known as the Black Swordsman, is out for revenge. After a tumultuous childhood, he finally finds someone he respects and believes he can trust, only to have everything fall apart when this person takes away everything important to Guts for the purpose of fulfilling his own desires. Now marked for death, Guts becomes condemned to a fate in which he is relentlessly pursued by demonic beings.\n\nSetting out on a dreadful quest riddled with misfortune, Guts, armed with a massive sword and monstrous strength, will let nothing stop him, not even death itself, until he is finally able to take the head of the one who stripped him\u2014and his loved one\u2014of their humanity.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 14: Berserk: The Prototype",
+  "mean": 9.46,
+  "num_scoring_users": 406119,
+  "num_list_users": 811809,
+  "nsfw": "white",
+  "genres": [
+    { "id": 1, "name": "Action" },
+    { "id": 2, "name": "Adventure" },
+    { "id": 46, "name": "Award Winning" },
+    { "id": 8, "name": "Drama" },
+    { "id": 10, "name": "Fantasy" },
+    { "id": 58, "name": "Gore" },
+    { "id": 14, "name": "Horror" },
+    { "id": 38, "name": "Military" },
+    { "id": 40, "name": "Psychological" },
+    { "id": 41, "name": "Seinen" }
+  ],
+  "media_type": "manga",
+  "status": "currently_publishing",
+  "num_volumes": 0,
+  "num_chapters": 0,
+  "authors": [
+    {
+      "node": { "id": 1868, "first_name": "Kentarou", "last_name": "Miura" },
+      "role": "Story & Art"
+    },
+    {
+      "node": { "id": 49592, "first_name": "", "last_name": "Studio Gaga" },
+      "role": "Art"
+    }
+  ],
+  "serialization": [{ "node": { "id": 2, "name": "Young Animal" } }],
+  "related_anime": [],
+  "related_manga": [
+    {
+      "node": {
+        "id": 92299,
+        "title": "Berserk: Shinen no Kami 2",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/162254.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/162254l.webp"
+        }
+      },
+      "relation_type": "other",
+      "relation_type_formatted": "Other"
+    },
+    {
+      "node": {
+        "id": 106677,
+        "title": "Shousetsu Berserk: Enryuu no Kishi",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/3\/266240.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/3\/266240l.webp"
+        }
+      },
+      "relation_type": "spin_off",
+      "relation_type_formatted": "Spin-off"
+    }
+  ]
+}

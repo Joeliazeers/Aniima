@@ -1,0 +1,119 @@
+{
+  "data": [
+    {
+      "node": {
+        "id": 68,
+        "title": "3.3.7 Byooshi!!",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/267905.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/267905l.jpg"
+        },
+        "num_chapters": 86,
+        "num_volumes": 10
+      },
+      "list_status": {
+        "status": "dropped",
+        "is_rereading": false,
+        "num_volumes_read": 0,
+        "num_chapters_read": 14,
+        "score": 7,
+        "updated_at": "2008-10-13T06:44:37+00:00",
+        "start_date": "2007-08-07",
+        "num_times_reread": 0,
+        "comments": "Main character looks like a moron. Don't really like the story all that much either."
+      }
+    },
+    {
+      "node": {
+        "id": 32,
+        "title": "666 Satan",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/3\/267783.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/3\/267783l.jpg"
+        },
+        "num_chapters": 78,
+        "num_volumes": 19
+      },
+      "list_status": {
+        "status": "plan_to_read",
+        "is_rereading": false,
+        "num_volumes_read": 0,
+        "num_chapters_read": 0,
+        "score": 0,
+        "updated_at": "2007-08-23T04:28:01+00:00",
+        "num_times_reread": 0,
+        "comments": ""
+      }
+    },
+    {
+      "node": {
+        "id": 4344,
+        "title": "Aflame Inferno",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/55009.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/55009l.jpg"
+        },
+        "num_chapters": 50,
+        "num_volumes": 6
+      },
+      "list_status": {
+        "status": "plan_to_read",
+        "is_rereading": false,
+        "num_volumes_read": 0,
+        "num_chapters_read": 0,
+        "score": 0,
+        "updated_at": "2009-04-08T06:54:24+00:00",
+        "num_times_reread": 0,
+        "comments": ""
+      }
+    },
+    {
+      "node": {
+        "id": 615,
+        "title": "Ai Kora",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/2\/60629.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/2\/60629l.jpg"
+        },
+        "num_chapters": 120,
+        "num_volumes": 12
+      },
+      "list_status": {
+        "status": "plan_to_read",
+        "is_rereading": false,
+        "num_volumes_read": 12,
+        "num_chapters_read": 119,
+        "score": 0,
+        "updated_at": "2007-08-26T03:34:42+00:00",
+        "num_times_reread": 0,
+        "comments": ""
+      }
+    },
+    {
+      "node": {
+        "id": 900,
+        "title": "Akane-chan Overdrive",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/58513.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/manga\/1\/58513l.webp"
+        },
+        "num_chapters": 10,
+        "num_volumes": 2
+      },
+      "list_status": {
+        "status": "dropped",
+        "is_rereading": false,
+        "num_volumes_read": 0,
+        "num_chapters_read": 1,
+        "score": 0,
+        "updated_at": "2007-10-17T20:25:19+00:00",
+        "start_date": "2007-07-28",
+        "num_times_reread": 0,
+        "comments": ""
+      }
+    }
+  ],
+  "paging": {
+    "next": "https:\/\/api.myanimelist.net\/v2\/users\/Xinil\/mangalist?offset=5&nsfw=true&limit=5&fields=list_status%7Bstatus%2Cscore%2Cnum_chapters_read%2Cnum_volumes_read%2Cis_rereading%2Cnum_times_reread%2Cstart_date%2Cfinish_date%2Ccomments%2Cupdated_at%7D%2Cnum_chapters%2Cnum_volumes"
+  }
+}

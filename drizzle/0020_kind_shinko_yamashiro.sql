@@ -1,0 +1,1 @@
+ALTER TYPE "public"."list_view" ADD VALUE 'list';

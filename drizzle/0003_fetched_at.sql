@@ -1,0 +1,1 @@
+ALTER TABLE "media_external_id" ADD COLUMN "fetched_at" timestamp with time zone;

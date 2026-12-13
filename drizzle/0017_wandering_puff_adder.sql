@@ -1,0 +1,1 @@
+ALTER TABLE "media" ADD COLUMN "trailer_youtube_id" text;

@@ -1,0 +1,138 @@
+{
+  "id": "a67861d8-f689-4aa2-b30d-08b5f562fa70",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {},
+  "enums": {
+    "public.job_kind": {
+      "name": "job_kind",
+      "schema": "public",
+      "values": [
+        "mal_import",
+        "mal_sync",
+        "catalog_refresh",
+        "catalog_seed"
+      ]
+    },
+    "public.job_state": {
+      "name": "job_state",
+      "schema": "public",
+      "values": [
+        "queued",
+        "running",
+        "succeeded",
+        "failed",
+        "partial"
+      ]
+    },
+    "public.list_status": {
+      "name": "list_status",
+      "schema": "public",
+      "values": [
+        "current",
+        "planning",
+        "completed",
+        "dropped",
+        "paused"
+      ]
+    },
+    "public.media_format": {
+      "name": "media_format",
+      "schema": "public",
+      "values": [
+        "tv",
+        "tv_short",
+        "movie",
+        "ova",
+        "ona",
+        "special",
+        "music",
+        "manga",
+        "manhwa",
+        "manhua",
+        "novel",
+        "light_novel",
+        "one_shot",
+        "doujin"
+      ]
+    },
+    "public.media_kind": {
+      "name": "media_kind",
+      "schema": "public",
+      "values": [
+        "anime",
+        "manga"
+      ]
+    },
+    "public.provider": {
+      "name": "provider",
+      "schema": "public",
+      "values": [
+        "mal",
+        "anilist",
+        "anidb",
+        "kitsu",
+        "offline_db",
+        "manual"
+      ]
+    },
+    "public.rec_section": {
+      "name": "rec_section",
+      "schema": "public",
+      "values": [
+        "new_anime",
+        "new_manga",
+        "rewatch_anime",
+        "reread_manga"
+      ]
+    },
+    "public.release_status": {
+      "name": "release_status",
+      "schema": "public",
+      "values": [
+        "not_yet_released",
+        "releasing",
+        "finished",
+        "hiatus",
+        "cancelled"
+      ]
+    },
+    "public.season": {
+      "name": "season",
+      "schema": "public",
+      "values": [
+        "winter",
+        "spring",
+        "summer",
+        "fall"
+      ]
+    },
+    "public.user_role": {
+      "name": "user_role",
+      "schema": "public",
+      "values": [
+        "user",
+        "admin"
+      ]
+    },
+    "public.visibility": {
+      "name": "visibility",
+      "schema": "public",
+      "values": [
+        "public",
+        "private"
+      ]
+    }
+  },
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

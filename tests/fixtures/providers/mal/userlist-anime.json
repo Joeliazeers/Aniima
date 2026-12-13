@@ -1,0 +1,114 @@
+{
+  "data": [
+    {
+      "node": {
+        "id": 48,
+        "title": ".hack\/\/Sign",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1443\/94665.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1443\/94665l.jpg"
+        },
+        "num_episodes": 26
+      },
+      "list_status": {
+        "status": "completed",
+        "score": 7,
+        "num_episodes_watched": 26,
+        "is_rewatching": false,
+        "updated_at": "2007-03-07T17:49:39+00:00",
+        "start_date": "2002-10-18",
+        "finish_date": "2002-10-27",
+        "num_times_rewatched": 0,
+        "comments": ""
+      }
+    },
+    {
+      "node": {
+        "id": 320,
+        "title": "A Kite",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1224\/113092.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1224\/113092l.webp"
+        },
+        "num_episodes": 2
+      },
+      "list_status": {
+        "status": "completed",
+        "score": 5,
+        "num_episodes_watched": 2,
+        "is_rewatching": false,
+        "updated_at": "2006-03-07T04:01:44+00:00",
+        "start_date": "2003-02-15",
+        "finish_date": "2003-02-15",
+        "num_times_rewatched": 0,
+        "comments": ""
+      }
+    },
+    {
+      "node": {
+        "id": 9776,
+        "title": "A-Channel",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1333\/110595.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1333\/110595l.jpg"
+        },
+        "num_episodes": 12
+      },
+      "list_status": {
+        "status": "plan_to_watch",
+        "score": 0,
+        "num_episodes_watched": 0,
+        "is_rewatching": false,
+        "updated_at": "2015-05-27T23:23:02+00:00",
+        "num_times_rewatched": 0,
+        "comments": ""
+      }
+    },
+    {
+      "node": {
+        "id": 49,
+        "title": "Aa! Megami-sama!",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1566\/152081.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1566\/152081l.webp"
+        },
+        "num_episodes": 5
+      },
+      "list_status": {
+        "status": "completed",
+        "score": 8,
+        "num_episodes_watched": 5,
+        "is_rewatching": false,
+        "updated_at": "2007-04-15T00:18:09+00:00",
+        "start_date": "2002-05-15",
+        "finish_date": "2002-05-15",
+        "num_times_rewatched": 1,
+        "comments": "<br \/>\nDownloaded Episodes: 5"
+      }
+    },
+    {
+      "node": {
+        "id": 50,
+        "title": "Aa! Megami-sama! (TV)",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1976\/99376.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1976\/99376l.jpg"
+        },
+        "num_episodes": 24
+      },
+      "list_status": {
+        "status": "dropped",
+        "score": 0,
+        "num_episodes_watched": 1,
+        "is_rewatching": false,
+        "updated_at": "2008-06-23T20:15:45+00:00",
+        "start_date": "2005-02-06",
+        "num_times_rewatched": 0,
+        "comments": "Hate the animation of Belldandy. Can't bear to watch. OVA &gt; TV."
+      }
+    }
+  ],
+  "paging": {
+    "next": "https:\/\/api.myanimelist.net\/v2\/users\/Xinil\/animelist?offset=5&nsfw=true&limit=5&fields=list_status%7Bstatus%2Cscore%2Cnum_episodes_watched%2Cis_rewatching%2Cnum_times_rewatched%2Cstart_date%2Cfinish_date%2Ccomments%2Cupdated_at%7D%2Cnum_episodes"
+  }
+}

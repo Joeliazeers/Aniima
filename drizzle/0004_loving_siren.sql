@@ -1,0 +1,4 @@
+CREATE INDEX "media_popularity_idx" ON "media" USING btree ("kind","popularity" DESC NULLS LAST,"id" DESC NULLS LAST) WHERE "media"."visibility" = 'public';--> statement-breakpoint
+CREATE INDEX "media_start_idx" ON "media" USING btree ("kind","start_date" DESC NULLS LAST,"id" DESC NULLS LAST) WHERE "media"."visibility" = 'public' AND "media"."start_date" IS NOT NULL;--> statement-breakpoint
+CREATE INDEX "media_score_idx" ON "media" USING btree ("kind","score_display" DESC NULLS LAST) WHERE "media"."visibility" = 'public' AND "media"."score_display" IS NOT NULL;--> statement-breakpoint
+CREATE INDEX "media_start_year_idx" ON "media" USING btree ("kind","start_year") WHERE "media"."visibility" = 'public';

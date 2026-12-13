@@ -1,0 +1,19 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "remote",
+  "description": "docs/plan/10 Capability: window controls only. remote.urls[0] is also APP_URL (build.rs). Local (bootstrap, devUrl in `cargo tauri dev`) gets the same set. internal-toggle-maximize = double-click on data-tauri-drag-region; is-* are read-only. Never add fs/shell/http/process/opener: the CSP allows 'unsafe-inline', so an XSS could call anything granted here.",
+  "windows": ["main"],
+  "remote": {
+    "urls": ["https://your-server.example.ts.net:8443/*"]
+  },
+  "permissions": [
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-internal-toggle-maximize",
+    "core:window:allow-is-maximized",
+    "core:window:allow-close",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-fullscreen",
+    "core:window:allow-is-fullscreen"
+  ]
+}

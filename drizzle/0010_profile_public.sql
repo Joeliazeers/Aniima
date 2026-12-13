@@ -1,0 +1,1 @@
+ALTER TABLE "user" ADD COLUMN "profile_public" boolean DEFAULT true NOT NULL;

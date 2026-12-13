@@ -1,0 +1,105 @@
+query (
+  $ids: [Int]
+  $type: MediaType
+  $format: MediaFormat
+  $status: MediaStatus
+  $perPage: Int
+) {
+  Page(perPage: $perPage) {
+    pageInfo {
+      hasNextPage
+    }
+    media(
+      id_in: $ids
+      type: $type
+      format: $format
+      status: $status
+      sort: POPULARITY_DESC
+    ) {
+      id
+      idMal
+      type
+      format
+      status
+      countryOfOrigin
+      isAdult
+      title {
+        romaji
+        english
+        native
+      }
+      synonyms
+      description
+      episodes
+      chapters
+      volumes
+      duration
+      season
+      seasonYear
+      startDate {
+        year
+        month
+        day
+      }
+      endDate {
+        year
+        month
+        day
+      }
+      coverImage {
+        extraLarge
+        color
+      }
+      bannerImage
+      trailer {
+        id
+        site
+      }
+      externalLinks {
+        url
+        site
+        type
+        icon
+        color
+        isDisabled
+      }
+      genres
+      averageScore
+      popularity
+      tags {
+        name
+        rank
+      }
+      studios {
+        edges {
+          isMain
+          node {
+            id
+            name
+            isAnimationStudio
+          }
+        }
+      }
+      staff(perPage: 25) {
+        edges {
+          role
+          node {
+            id
+            name {
+              full
+            }
+          }
+        }
+      }
+      relations {
+        edges {
+          relationType(version: 2)
+          node {
+            id
+            type
+          }
+        }
+      }
+    }
+  }
+}

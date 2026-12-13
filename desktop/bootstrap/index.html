@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>aniima</title>
+    <!-- docs/plan/10 "Offline / unreachable server": first page of the window, never the WebView2 error page. -->
+    <style>
+      :root {
+        color-scheme: dark light;
+        --canvas: #010102;
+        --surface: #0f1011;
+        --hairline: #23252a;
+        --ink: #f7f8f8;
+        --ink-subtle: #8a8f98;
+        --primary: #7556ee;
+        --primary-hover: #6a4be6;
+        --focus: #a08cff;
+      }
+      /* DESIGN.md `-light` twins. */
+      @media (prefers-color-scheme: light) {
+        :root {
+          --canvas: #fcfcfd;
+          --surface: #f5f6f7;
+          --hairline: #cfd1d7;
+          --ink: #0f1011;
+          --ink-subtle: #5f646c;
+          --primary: #6140dc;
+          --primary-hover: #5836d0;
+          --focus: #6140dc;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: var(--canvas);
+        color: var(--ink);
+        font:
+          15px/1.5 system-ui,
+          "Segoe UI",
+          sans-serif;
+        user-select: none;
+      }
+      main {
+        width: min(26rem, 100% - 2rem);
+        text-align: center;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: 1.75rem;
+        letter-spacing: -0.02em;
+      }
+      p {
+        margin: 0;
+        color: var(--ink-subtle);
+      }
+      .error {
+        margin-top: 1.25rem;
+        padding: 0.75rem 1rem;
+        border: 1px solid var(--hairline);
+        border-radius: 8px;
+        background: var(--surface);
+        text-align: left;
+      }
+      .error strong {
+        display: block;
+        color: var(--ink);
+      }
+      .error code {
+        font-size: 0.8125rem;
+        word-break: break-word;
+        user-select: text;
+      }
+      button {
+        margin-top: 1.25rem;
+        padding: 0.5rem 1.25rem;
+        border: 0;
+        border-radius: 8px;
+        background: var(--primary);
+        color: #ffffff;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: var(--primary-hover);
+      }
+      button:focus-visible {
+        outline: 2px solid var(--focus);
+        outline-offset: 2px;
+      }
+      [hidden] {
+        display: none;
+      }
+      /* The window has no native frame: without this bar a down server leaves no way to move or close it. */
+      .bar {
+        position: fixed;
+        inset: 0 0 auto;
+        height: 40px;
+        display: flex;
+        justify-content: flex-end;
+      }
+      .bar button {
+        margin: 0;
+        width: 46px;
+        padding: 0;
+        border-radius: 0;
+        background: transparent;
+        color: var(--ink-subtle);
+        display: grid;
+        place-items: center;
+      }
+      .bar button:hover {
+        background: var(--surface);
+        color: var(--ink);
+      }
+      .bar button.close:hover {
+        background: #b42318;
+        color: #ffffff;
+      }
+      .bar button:focus-visible {
+        outline-offset: -2px;
+      }
+      .bar svg {
+        width: 10px;
+        height: 10px;
+        stroke: currentColor;
+        fill: none;
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: progress;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar" data-tauri-drag-region>
+      <button type="button" data-window="minimize" aria-label="Minimize">
+        <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0 5.5h10" /></svg>
+      </button>
+      <button type="button" class="close" data-window="close" aria-label="Close">
+        <svg viewBox="0 0 10 10" aria-hidden="true">
+          <path d="m.5.5 9 9m0-9-9 9" />
+        </svg>
+      </button>
+    </div>
+    <main>
+      <h1>aniima</h1>
+      <p id="status" role="status">Connecting…</p>
+      <div id="failed" hidden>
+        <div class="error">
+          <strong>The server can't be reached.</strong>
+          <code id="error"></code>
+        </div>
+        <button id="retry" type="button">Retry</button>
+      </div>
+    </main>
+    <script>
+      const PROBE_TIMEOUT_MS = 8000;
+      const status = document.getElementById("status");
+      const failed = document.getElementById("failed");
+      const retry = document.getElementById("retry");
+
+      // The shell sends the window back here with ?lost=1 when the server drops mid-session.
+      const lost = new URLSearchParams(location.search).has("lost");
+
+      async function connect() {
+        status.textContent = "Connecting…";
+        retry.disabled = true;
+        try {
+          const appUrl = window.__APP_URL__;
+          if (!appUrl)
+            throw new Error(
+              "APP_URL is missing: open this page through the desktop shell.",
+            );
+          // /api/health sends CORS for this origin (config.desktop.shellOrigins), so the status is readable.
+          // A 503 "degraded" (worker behind, database up) still serves pages; a database outage does not.
+          // A Funnel 502 has no CORS header, so fetch rejects.
+          const response = await fetch(new URL("/api/health", appUrl), {
+            cache: "no-store",
+            signal: AbortSignal.timeout(PROBE_TIMEOUT_MS),
+          });
+          const body = await response.json().catch(() => ({}));
+          if (!response.ok && body.status !== "degraded")
+            throw new Error(`The server answered HTTP ${response.status}.`);
+          location.replace(appUrl);
+        } catch (error) {
+          status.textContent = lost
+            ? "Lost the connection to the server."
+            : "Couldn't connect.";
+          document.getElementById("error").textContent =
+            `Last error: ${error.message}`;
+          failed.hidden = false;
+          retry.disabled = false;
+          retry.focus();
+        }
+      }
+
+      for (const button of document.querySelectorAll("[data-window]"))
+        button.addEventListener("click", () =>
+          window.__TAURI_INTERNALS__
+            ?.invoke(`plugin:window|${button.dataset.window}`, {
+              label: "main",
+            })
+            .catch((error) => console.warn("window control failed", error)),
+        );
+      retry.addEventListener("click", connect);
+      connect();
+    </script>
+  </body>
+</html>

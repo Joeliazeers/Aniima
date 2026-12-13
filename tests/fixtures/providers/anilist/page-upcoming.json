@@ -1,0 +1,168 @@
+{
+  "data": {
+    "Page": {
+      "pageInfo": { "hasNextPage": true },
+      "media": [
+        {
+          "id": 195539,
+          "idMal": 61990,
+          "type": "ANIME",
+          "format": "ONA",
+          "status": "NOT_YET_RELEASED",
+          "countryOfOrigin": "JP",
+          "isAdult": false,
+          "title": {
+            "romaji": "Cyberpunk: Edgerunners 2",
+            "english": "Cyberpunk: Edgerunners 2",
+            "native": "\u30b5\u30a4\u30d0\u30fc\u30d1\u30f3\u30af: \u30a8\u30c3\u30b8\u30e9\u30f3\u30ca\u30fc\u30ba2"
+          },
+          "synonyms": [
+            "\u30b5\u30a4\u30d0\u30fc\u30d1\u30f3\u30af: \u30a8\u30c3\u30b8\u30e9\u30f3\u30ca\u30fc\u30ba II",
+            "Cyberpunk: Edgerunners II"
+          ],
+          "description": "<i>Cyberpunk: Edgerunners 2<\/i> pulls you back into Night City, where lives become entangled to the extreme. Weak, a washed-up cyberpunk legend, is now forced to live without chrome as he searches for a sense of purpose in a world that\u2019s passed him by. Meanwhile, the deadly nomad D sets out on a path to revenge that brings him close to corpo secrets never meant to be found. Across this ten-episode standalone series, uncover a story of family, obsession, legacy \u2014 and how your lens reflects the stories of the people around you..<br><br>\n\nWhen the world is blinded by spectacle, what extremes do you have to go to make your story matter?<br><br>\n(Source: Cyberpunk: Edgerunners 2 Official Site, Official Twitter)",
+          "episodes": 10,
+          "chapters": null,
+          "volumes": null,
+          "duration": null,
+          "season": "FALL",
+          "seasonYear": 2026,
+          "startDate": { "year": 2026, "month": 10, "day": 20 },
+          "endDate": { "year": null, "month": null, "day": null },
+          "coverImage": {
+            "extraLarge": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/cover\/large\/bx195539-jaarfaxv6K0Z.jpg",
+            "color": "#1ac9e4"
+          },
+          "bannerImage": "https:\/\/s4.anilist.co\/file\/anilistcdn\/media\/anime\/banner\/195539-2obqrBzqrOSR.jpg",
+          "genres": ["Action", "Drama", "Sci-Fi"],
+          "averageScore": null,
+          "popularity": 77081,
+          "tags": [
+            { "name": "Cyberpunk", "rank": 95 },
+            { "name": "Cyborg", "rank": 95 },
+            { "name": "Urban", "rank": 95 },
+            { "name": "Dystopian", "rank": 83 },
+            { "name": "Gore", "rank": 79 },
+            { "name": "Guns", "rank": 79 },
+            { "name": "Crime", "rank": 79 }
+          ],
+          "studios": {
+            "edges": [
+              {
+                "isMain": true,
+                "node": {
+                  "id": 803,
+                  "name": "TRIGGER",
+                  "isAnimationStudio": true
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 7355,
+                  "name": "CD PROJEKT RED",
+                  "isAnimationStudio": false
+                }
+              },
+              {
+                "isMain": false,
+                "node": {
+                  "id": 6787,
+                  "name": "Netflix",
+                  "isAnimationStudio": false
+                }
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "Storyboard (OP)",
+                "node": { "id": 97349, "name": { "full": "Hiroyuki Imaishi" } }
+              },
+              {
+                "role": "Music",
+                "node": { "id": 100328, "name": { "full": "Tsuneo Imahori" } }
+              },
+              {
+                "role": "Series Composition",
+                "node": { "id": 108023, "name": { "full": "Masahiko Ootsuka" } }
+              },
+              {
+                "role": "Assistant Director",
+                "node": { "id": 132692, "name": { "full": "Naoto Uchida" } }
+              },
+              {
+                "role": "Director",
+                "node": { "id": 135996, "name": { "full": "Kai Ikarashi" } }
+              },
+              {
+                "role": "Character Design",
+                "node": { "id": 156292, "name": { "full": "Ichigo Kanno" } }
+              },
+              {
+                "role": "Chief Animation Director",
+                "node": { "id": 156292, "name": { "full": "Ichigo Kanno" } }
+              },
+              {
+                "role": "Original Creator",
+                "node": { "id": 180534, "name": { "full": "Mike Pondsmith" } }
+              },
+              {
+                "role": "Series Composition",
+                "node": { "id": 287752, "name": { "full": "Bartosz Sztybor" } }
+              },
+              {
+                "role": "Producer",
+                "node": { "id": 287752, "name": { "full": "Bartosz Sztybor" } }
+              },
+              {
+                "role": "Producer",
+                "node": { "id": 289685, "name": { "full": "Satoru Honma" } }
+              },
+              {
+                "role": "Executive Producer",
+                "node": { "id": 289687, "name": { "full": "Saya Elder" } }
+              },
+              {
+                "role": "Theme Song Performance (OP)",
+                "node": { "id": 403345, "name": { "full": "The Cure" } }
+              },
+              {
+                "role": "Theme Song Performance (ED)",
+                "node": { "id": 403346, "name": { "full": "Syvan Meller" } }
+              },
+              {
+                "role": "Theme Song Composition (OP)",
+                "node": { "id": 408679, "name": { "full": "Michael Dempsey" } }
+              },
+              {
+                "role": "Theme Song Lyrics (OP)",
+                "node": { "id": 408680, "name": { "full": "Robert Smith" } }
+              },
+              {
+                "role": "Theme Song Composition (OP)",
+                "node": { "id": 408680, "name": { "full": "Robert Smith" } }
+              },
+              {
+                "role": "Theme Song Composition (OP)",
+                "node": {
+                  "id": 408681,
+                  "name": { "full": "Laurence Tolhurst" }
+                }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "OTHER",
+                "node": { "id": 120377, "type": "ANIME" }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
