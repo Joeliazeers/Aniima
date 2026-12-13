@@ -2,6 +2,8 @@
 
 Self-hosted anime and manga tracker with its own catalog, MyAnimeList import/sync and recommendations.
 
+**Try it:** https://homeserver-jee.tail9ddeef.ts.net:8443
+
 ![Discover page on desktop and mobile](docs/mockups/hero.jpg)
 
 ![Home, browse and title pages](docs/mockups/pages.jpg)
