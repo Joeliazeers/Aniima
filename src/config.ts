@@ -119,6 +119,8 @@ export const config = {
      * neither picks its own bucket nor, if the proxy appends, collapses everyone into one shared bucket.
      */
     trustedProxies: ["127.0.0.1", "::1"],
+    // The Vercel project that only rewrites to this server; BETTER_AUTH_URL stays the Funnel URL.
+    proxyHost: "aniima.vercel.app",
   },
 
   /** score: whole 1–10 or none, same as MAL (lossless sync, docs/plan/04 §4.3). */

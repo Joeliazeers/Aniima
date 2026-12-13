@@ -35,7 +35,12 @@ export default function nextConfig(phase: string): NextConfig {
     // Dev only: bottom-left would sit on the desktop shell's sidebar toggle (docs/plan/10).
     devIndicators: { position: "bottom-right" },
     // A MAL XML export upload (docs/plan/03, Import) is bigger than the 1 MB default.
-    experimental: { serverActions: { bodySizeLimit: config.mal.xmlMaxBytes } },
+    experimental: {
+      serverActions: {
+        bodySizeLimit: config.mal.xmlMaxBytes,
+        allowedOrigins: [config.auth.proxyHost],
+      },
+    },
     images: {
       // Every CDN the catalog stores cover URLs for (offline-DB brings the long tail; AniList/MAL are most).
       remotePatterns: config.images.remotePatterns.map((pattern) => ({

@@ -50,6 +50,7 @@ function createAuth() {
   return betterAuth({
     secret: BETTER_AUTH_SECRET,
     baseURL: BETTER_AUTH_URL,
+    trustedOrigins: [`https://${config.auth.proxyHost}`],
     database: authDatabase(),
     emailAndPassword: {
       enabled: true,

@@ -2,7 +2,7 @@
 
 Self-hosted anime and manga tracker with its own catalog, MyAnimeList import/sync and recommendations.
 
-**Try it:** https://homeserver-jee.tail9ddeef.ts.net:8443
+**Try it:** https://aniima.vercel.app
 
 ![Discover page on desktop and mobile](docs/mockups/hero.jpg)
 
